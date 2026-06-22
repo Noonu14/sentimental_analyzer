@@ -183,26 +183,13 @@ pip install -r requirements.txt
 - Sentiment history storage
 - Multilingual sentiment analysis
 - AI-powered sentiment analysis using Transformer models
-
----
-
-## Screenshots
-
-Add screenshots here after running the project.
-
-```text
-screenshots/
-├── homepage.png
-└── result.png
-```
-
 ---
 
 ## Author
 
-Your Name
+Neenu Josey
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/Noonu14
 
 ---
 
